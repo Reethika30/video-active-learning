@@ -4,6 +4,8 @@ data/
 *.webm
 *.pt
 hf_cache/
+sam2_run.log
+checkpoints/
 .venv/
 __pycache__/
 *.egg-info/

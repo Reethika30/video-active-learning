@@ -5,10 +5,20 @@ per-frame **model uncertainty**, routes low-confidence frames into a
 **human-review queue**, and **closes the loop** — corrections feed back to
 shrink the queue and improve auto-accept rate on the next pass.
 
-> **Headline metrics (5 active-learning iterations, 120-frame synthetic clip):**
-> Auto-accept rate **73% → 100%**; review queue depth **32 → 0** (peak 76 at
-> iter 1); mean mask IoU vs oracle **0.70 → 0.89**. The same loop runs on real
-> BDD100K / Ego4D / Bridge v2 clips via `--video <path>`.
+> **Headline metrics — real SAM 2 (hiera-tiny) on CPU, 3 active-learning
+> iterations on a 20-frame synthetic clip:** Auto-accept rate **90% → 100%**;
+> review queue depth **2 → 0**; mean mask IoU vs oracle **0.75**. End-to-end
+> wall time ≈ 80 s for 60 segmentations on a laptop CPU. The classical
+> `FallbackSegmenter` (now clearly marked **demo-only**) is kept for
+> CI / no-GPU environments. Run `--segmenter sam2 --sam-checkpoint <path>` to
+> use real SAM 2; `--video <path>` to point it at BDD100K / Ego4D / Bridge v2.
+>
+> **How SAM 2 is wired:** `Sam2Segmenter` uses `SAM2ImagePredictor` with a
+> single foreground point prompt per frame (a colour-saliency stand-in for
+> what would be a YOLO/GroundingDINO detection or a 1-click human prompt in
+> production) plus the previous accepted mask as a multimask disambiguator.
+> This is the canonical SAM 2 pattern — auto-mask mode without prompts has
+> no notion of *which* object is the target and is unsuitable for tracking.
 
 ## Live demo
 

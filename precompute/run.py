@@ -59,7 +59,8 @@ def main() -> None:
     p.add_argument("--iterations", type=int, default=5)
     p.add_argument("--initial-tau", type=float, default=0.22)
     p.add_argument("--sam-checkpoint", type=str, default=None)
-    p.add_argument("--sam-config", type=str, default="sam2_hiera_t.yaml")
+    p.add_argument("--sam-config", type=str,
+                   default="configs/sam2/sam2_hiera_t.yaml")
     p.add_argument("--segmenter", choices=["auto", "sam2", "fallback"], default="auto")
     args = p.parse_args()
 
