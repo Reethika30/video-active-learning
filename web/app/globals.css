@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+html, body { background: #0b0f17; color: #e5e7eb; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; }
+
+.panel {
+  background: linear-gradient(180deg, rgba(31,41,55,0.35), rgba(17,24,38,0.8));
+  border: 1px solid #1f2937;
+  border-radius: 14px;
+}
+.tag { @apply text-xs px-2 py-0.5 rounded-full border border-line text-gray-300; }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
