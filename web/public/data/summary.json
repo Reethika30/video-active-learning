@@ -1,0 +1,13 @@
+{
+  "source": "synthetic",
+  "segmenter_backend": "sam2",
+  "n_frames": 20,
+  "n_iterations": 3,
+  "auto_accept_first": 0.9,
+  "auto_accept_last": 1.0,
+  "queue_depth_first": 2,
+  "queue_depth_last": 0,
+  "mean_iou_first": 0.752,
+  "mean_iou_last": 0.752,
+  "headline": "Auto-accept 90% \u2192 100% \u00b7 queue 2 \u2192 0 \u00b7 mIoU 0.75 \u2192 0.75 across 3 iterations on 20 frames"
+}

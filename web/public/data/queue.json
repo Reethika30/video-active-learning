@@ -1,0 +1,40 @@
+[
+  {
+    "frame_id": "e8b6606e72",
+    "iteration": 0,
+    "uncertainty": 0.26732563972473145,
+    "reason": "high_uncertainty",
+    "assigned_to": null,
+    "status": "corrected",
+    "history": [
+      {
+        "event": "enqueued",
+        "iteration": 0,
+        "reason": "high_uncertainty"
+      },
+      {
+        "event": "corrected",
+        "iteration": 0
+      }
+    ]
+  },
+  {
+    "frame_id": "dab819d283",
+    "iteration": 0,
+    "uncertainty": 0.27525943517684937,
+    "reason": "high_uncertainty",
+    "assigned_to": null,
+    "status": "corrected",
+    "history": [
+      {
+        "event": "enqueued",
+        "iteration": 0,
+        "reason": "high_uncertainty"
+      },
+      {
+        "event": "corrected",
+        "iteration": 0
+      }
+    ]
+  }
+]
